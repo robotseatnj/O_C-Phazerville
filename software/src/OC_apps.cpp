@@ -47,6 +47,7 @@ namespace menu = OC::menu;
 
 #include "APP_CALIBR8OR.h"
 #include "APP_SCENES.h"
+#include "APP_POLYGATE.h"
 #include "APP_ASR.h"
 #include "APP_H1200.h"
 #include "APP_AUTOMATONNETZ.h"
@@ -99,6 +100,9 @@ static constexpr OC::App available_apps[] = {
   #endif
   #ifdef ENABLE_APP_SCENES
   DECLARE_APP('S','X', "Scenery", ScenesApp),
+  #endif
+  #ifdef ENABLE_APP_POLYGATE
+  DECLARE_APP('P','G', "PolyGate", POLYGATE),
   #endif
 
   #ifdef ENABLE_APP_ASR
